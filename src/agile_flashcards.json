@@ -1,0 +1,289 @@
+[
+  {
+    "frontTitle": "Acceptance Criteria",
+    "frontHint": "A completion condition in Agile. Tap to see the definition.",
+    "backTitle": "Acceptance Criteria",
+    "backDefinition": "A set of conditions that a work item must satisfy to be considered complete and acceptable to the product owner or stakeholders.",
+    "backUrl": "https://www.agilealliance.org/glossary/acceptance/"
+  },
+  {
+    "frontTitle": "Acceptance Test-Driven Development (ATDD)",
+    "frontHint": "A collaborative Agile practice. Tap to see the definition.",
+    "backTitle": "Acceptance Test-Driven Development (ATDD)",
+    "backDefinition": "A practice in which the whole team collaboratively discusses acceptance criteria and creates acceptance tests before implementing functionality.",
+    "backUrl": "https://www.agilealliance.org/glossary/atdd/"
+  },
+  {
+    "frontTitle": "Agile",
+    "frontHint": "The foundational methodology. Tap to see the definition.",
+    "backTitle": "Agile",
+    "backDefinition": "An iterative approach to project management and software development where requirements and solutions evolve through collaboration between self-organizing, cross-functional teams.",
+    "backUrl": "https://www.agilealliance.org/agile101/"
+  }, 
+  {
+    "frontTitle": "Backlog",
+    "frontHint": "A core planning artifact. Tap to see the definition.",
+    "backTitle": "Backlog",
+    "backDefinition": "A prioritized list of tasks, features, bugs, or user stories that a team needs to complete to achieve the project goal.",
+    "backUrl": "https://www.agilealliance.org/glossary/backlog/"
+  },
+  {
+    "frontTitle": "Backlog Refinement",
+    "frontHint": "An ongoing Agile activity. Tap to see the definition.",
+    "backTitle": "Backlog Refinement",
+    "backDefinition": "The ongoing process of reviewing, estimating, and reprioritizing backlog items to ensure they are ready for upcoming sprints. Also called backlog grooming.",
+    "backUrl": "https://www.agilealliance.org/glossary/backlog-grooming/"
+  },
+  {
+    "frontTitle": "Burndown Chart",
+    "frontHint": "A progress tracking tool. Tap to see the definition.",
+    "backTitle": "Burndown Chart",
+    "backDefinition": "A graphical representation tracking the amount of work remaining versus time elapsed in a sprint or project, used to forecast completion.",
+    "backUrl": "https://www.agilealliance.org/glossary/burndown-chart/"
+  },
+  {
+    "frontTitle": "Cadence",
+    "frontHint": "The rhythm of Agile. Tap to see the definition.",
+    "backTitle": "Cadence",
+    "backDefinition": "The regular, predictable rhythm of Agile iteration cycles, such as the fixed length of sprints, that provides a consistent heartbeat for the team.",
+    "backUrl": "https://www.agilealliance.org/glossary/iteration/"
+  },
+  {
+    "frontTitle": "Continuous Integration (CI)",
+    "frontHint": "A key engineering practice. Tap to see the definition.",
+    "backTitle": "Continuous Integration (CI)",
+    "backDefinition": "An Agile practice where developers frequently merge their code changes into a shared repository\u2014often multiple times per day\u2014triggering automated builds and tests to detect errors quickly.",
+    "backUrl": "https://www.agilealliance.org/glossary/continuous-integration/"
+  },
+  {
+    "frontTitle": "Cross-Functional Team",
+    "frontHint": "A self-sufficient Agile team. Tap to see the definition.",
+    "backTitle": "Cross-Functional Team",
+    "backDefinition": "A team composed of members with all the functional skills\u2014design, development, testing\u2014needed to deliver a working product increment without external dependencies.",
+    "backUrl": "https://www.agilealliance.org/glossary/cross-functional-team/"
+  },
+  {
+    "frontTitle": "Daily Scrum",
+    "frontHint": "A core Scrum ceremony. Tap to see the definition.",
+    "backTitle": "Daily Scrum",
+    "backDefinition": "A short (typically 15-minute) daily stand-up meeting where the Scrum team synchronizes activities and creates a plan for the next 24 hours by answering what was done, what will be done, and what blockers exist.",
+    "backUrl": "https://www.agilealliance.org/glossary/daily-meeting/"
+  },
+  {
+    "frontTitle": "Definition of Done (DoD)",
+    "frontHint": "A quality agreement in Scrum. Tap to see the definition.",
+    "backTitle": "Definition of Done (DoD)",
+    "backDefinition": "A shared, agreed-upon checklist of criteria that every product increment must meet before it can be considered truly complete and releasable.",
+    "backUrl": "https://www.agilealliance.org/glossary/definition-of-done/"
+  },
+  {
+    "frontTitle": "Definition of Ready (DoR)",
+    "frontHint": "A readiness checklist. Tap to see the definition.",
+    "backTitle": "Definition of Ready (DoR)",
+    "backDefinition": "A shared agreement of criteria a user story or backlog item must meet before the team accepts it into a sprint for development.",
+    "backUrl": "https://www.agilealliance.org/glossary/definition-of-ready/"
+  },
+  {
+    "frontTitle": "Epic",
+    "frontHint": "A large user story. Tap to see the definition.",
+    "backTitle": "Epic",
+    "backDefinition": "A large body of work that cannot fit into a single sprint and is broken down into smaller user stories; epics often represent a major feature or business initiative.",
+    "backUrl": "https://www.agilealliance.org/glossary/epic/"
+  },
+  {
+    "frontTitle": "Estimation",
+    "frontHint": "A sizing practice in Agile. Tap to see the definition.",
+    "backTitle": "Estimation",
+    "backDefinition": "The Agile process of approximating the relative effort required to complete backlog items, typically using story points or T-shirt sizing rather than hours.",
+    "backUrl": "https://www.agilealliance.org/glossary/points-estimates-in-agile/"
+  },
+  {
+    "frontTitle": "Information Radiator",
+    "frontHint": "A transparency tool. Tap to see the definition.",
+    "backTitle": "Information Radiator",
+    "backDefinition": "A large, highly visible display\u2014physical or digital\u2014placed in a team area to provide real-time project status, metrics, and progress to anyone who glances at it.",
+    "backUrl": "https://www.agilealliance.org/glossary/information-radiators/"
+  },
+  {
+    "frontTitle": "Iteration",
+    "frontHint": "A time-boxed work cycle. Tap to see the definition.",
+    "backTitle": "Iteration",
+    "backDefinition": "A short, fixed-length cycle (typically 1\u20134 weeks) in which an Agile team plans, builds, and reviews a working increment of the product.",
+    "backUrl": "https://www.agilealliance.org/glossary/iteration/"
+  },
+  {
+    "frontTitle": "Kanban",
+    "frontHint": "A visual workflow method. Tap to see the definition.",
+    "backTitle": "Kanban",
+    "backDefinition": "An Agile methodology that visualizes work as cards on a board, limits work-in-progress to reduce bottlenecks, and focuses on maximizing the flow of value to the customer.",
+    "backUrl": "https://www.agilealliance.org/glossary/kanban/"
+  },
+  {
+    "frontTitle": "Lean",
+    "frontHint": "The philosophy behind Agile. Tap to see the definition.",
+    "backTitle": "Lean",
+    "backDefinition": "A management philosophy focused on maximizing customer value while eliminating waste, originating from the Toyota Production System and foundational to many Agile principles.",
+    "backUrl": "https://www.agilealliance.org/glossary/lean/"
+  },
+  {
+    "frontTitle": "Minimum Viable Product (MVP)",
+    "frontHint": "The smallest shippable product. Tap to see the definition.",
+    "backTitle": "Minimum Viable Product (MVP)",
+    "backDefinition": "The version of a new product with just enough features to satisfy early adopters and gather validated learning for future development.",
+    "backUrl": "https://www.agilealliance.org/glossary/mvp/"
+  },
+  {
+    "frontTitle": "Pair Programming",
+    "frontHint": "A collaborative coding practice. Tap to see the definition.",
+    "backTitle": "Pair Programming",
+    "backDefinition": "An XP practice where two programmers share one workstation\u2014one writes code (the driver) while the other reviews each line in real time (the navigator)\u2014then swap roles.",
+    "backUrl": "https://www.agilealliance.org/glossary/pairing/"
+  },
+  {
+    "frontTitle": "Planning Poker",
+    "frontHint": "A consensus estimation game. Tap to see the definition.",
+    "backTitle": "Planning Poker",
+    "backDefinition": "A gamified estimation technique where team members independently choose a card representing their effort estimate for a backlog item, then reveal simultaneously and discuss differences until reaching consensus.",
+    "backUrl": "https://www.agilealliance.org/glossary/poker/"
+  },
+  {
+    "frontTitle": "Product Owner",
+    "frontHint": "A key Scrum role. Tap to see the definition.",
+    "backTitle": "Product Owner",
+    "backDefinition": "The Scrum team member responsible for maximizing product value by defining, prioritizing, and managing the product backlog and acting as the voice of the stakeholder.",
+    "backUrl": "https://www.agilealliance.org/glossary/product-owner/"
+  },
+  {
+    "frontTitle": "Product Roadmap",
+    "frontHint": "A strategic planning artifact. Tap to see the definition.",
+    "backTitle": "Product Roadmap",
+    "backDefinition": "A high-level visual plan outlining the vision, direction, priorities, and expected milestones of a product over time, used to align stakeholders.",
+    "backUrl": "https://www.agilealliance.org/glossary/roadmap/"
+  },
+  {
+    "frontTitle": "Refactoring",
+    "frontHint": "A code quality practice. Tap to see the definition.",
+    "backTitle": "Refactoring",
+    "backDefinition": "The process of restructuring existing code\u2014improving its internal structure, readability, and maintainability\u2014without changing its external behavior or functionality.",
+    "backUrl": "https://www.agilealliance.org/glossary/refactoring/"
+  },
+  {
+    "frontTitle": "Retrospective",
+    "frontHint": "A team improvement ceremony. Tap to see the definition.",
+    "backTitle": "Retrospective",
+    "backDefinition": "A regular meeting held at the end of each sprint where the team reflects on their process, identifies what went well and what didn't, and commits to improvements for the next sprint.",
+    "backUrl": "https://www.agilealliance.org/glossary/retrospective/"
+  }, 
+  {
+    "frontTitle": "Scrum",
+    "frontHint": "A popular Agile framework. Tap to see the definition.",
+    "backTitle": "Scrum",
+    "backDefinition": "A lightweight Agile framework for managing complex product development using fixed-length sprints, defined roles (Product Owner, Scrum Master, Developers), and ceremonies (planning, daily scrum, review, retrospective).",
+    "backUrl": "https://www.agilealliance.org/glossary/scrum/"
+  },
+  {
+    "frontTitle": "Scrum Master",
+    "frontHint": "A servant leader in Scrum. Tap to see the definition.",
+    "backTitle": "Scrum Master",
+    "backDefinition": "A Scrum team member responsible for coaching the team on Agile and Scrum practices, facilitating ceremonies, and removing impediments that block the team's progress.",
+    "backUrl": "https://www.agilealliance.org/glossary/scrum-master/"
+  },
+  {
+    "frontTitle": "Scrum of Scrums",
+    "frontHint": "A multi-team coordination technique. Tap to see the definition.",
+    "backTitle": "Scrum of Scrums",
+    "backDefinition": "A scaled Agile technique where representatives from multiple Scrum teams meet regularly to coordinate work, identify cross-team dependencies, and resolve impediments.",
+    "backUrl": "https://www.agilealliance.org/glossary/scrum-of-scrums/"
+  },
+  {
+    "frontTitle": "Spike",
+    "frontHint": "An exploratory research task. Tap to see the definition.",
+    "backTitle": "Spike",
+    "backDefinition": "A time-boxed task used in Agile to research a technical question, explore a solution approach, or reduce uncertainty\u2014producing knowledge rather than a shippable feature.",
+    "backUrl": "https://www.agilealliance.org/glossary/spike/"
+  },
+  {
+    "frontTitle": "Sprint",
+    "frontHint": "A core Agile/Scrum concept. Tap to see the definition.",
+    "backTitle": "Sprint",
+    "backDefinition": "A fixed-length iteration (typically 1\u20134 weeks) in the Scrum framework during which the team completes a set of backlog items and delivers a potentially shippable product increment.",
+    "backUrl": "https://www.agilealliance.org/glossary/iteration/"
+  },
+  {
+    "frontTitle": "Sprint Backlog",
+    "frontHint": "The sprint's task list. Tap to see the definition.",
+    "backTitle": "Sprint Backlog",
+    "backDefinition": "The subset of product backlog items selected for a sprint, plus a plan for delivering them, owned by the development team and updated daily.",
+    "backUrl": "https://www.agilealliance.org/glossary/sprint-backlog/"
+  },
+  {
+    "frontTitle": "Sprint Goal",
+    "frontHint": "A sprint's north star. Tap to see the definition.",
+    "backTitle": "Sprint Goal",
+    "backDefinition": "A single, concise objective that provides focus and direction for the sprint team, explaining why they are building the selected backlog items.",
+    "backUrl": "https://www.agilealliance.org/glossary/sprint-goal/"
+  },
+  {
+    "frontTitle": "Sprint Planning",
+    "frontHint": "A sprint kickoff ceremony. Tap to see the definition.",
+    "backTitle": "Sprint Planning",
+    "backDefinition": "A Scrum ceremony at the start of each sprint where the team selects backlog items, defines the sprint goal, and creates a plan for how to deliver the selected work.",
+    "backUrl": "https://www.agilealliance.org/glossary/sprint-planning/"
+  },
+  {
+    "frontTitle": "Sprint Retrospective",
+    "frontHint": "A sprint closing ceremony. Tap to see the definition.",
+    "backTitle": "Sprint Retrospective",
+    "backDefinition": "A Scrum ceremony held after the Sprint Review where the team inspects how they worked together and identifies the most important improvements to implement in the next sprint.",
+    "backUrl": "https://www.agilealliance.org/glossary/heartbeatretro/"
+  },
+  {
+    "frontTitle": "Sprint Review",
+    "frontHint": "A sprint demo ceremony. Tap to see the definition.",
+    "backTitle": "Sprint Review",
+    "backDefinition": "A Scrum ceremony held at the end of each sprint where the team demonstrates the completed increment to stakeholders, gathers feedback, and updates the product backlog accordingly.",
+    "backUrl": "https://www.agilealliance.org/glossary/sprint-review/"
+  },
+  {
+    "frontTitle": "Story Points",
+    "frontHint": "A relative effort unit. Tap to see the definition.",
+    "backTitle": "Story Points",
+    "backDefinition": "An abstract unit of measure used in Agile to estimate the relative effort, complexity, and risk of implementing a user story, enabling planning without committing to specific hours.",
+    "backUrl": "https://www.agilealliance.org/glossary/story-points/"
+  },
+  {
+    "frontTitle": "Test-Driven Development (TDD)",
+    "frontHint": "A test-first coding practice. Tap to see the definition.",
+    "backTitle": "Test-Driven Development (TDD)",
+    "backDefinition": "An XP engineering practice where developers write a failing automated test before writing the production code that makes it pass, creating a tight feedback loop and built-in test coverage.",
+    "backUrl": "https://www.agilealliance.org/glossary/tdd/"
+  },
+  {
+    "frontTitle": "Timeboxing",
+    "frontHint": "A time constraint technique. Tap to see the definition.",
+    "backTitle": "Timeboxing",
+    "backDefinition": "A scheduling practice in Agile where a fixed, maximum amount of time\u2014called a timebox\u2014is allocated to an activity (like a sprint or meeting), after which work stops and results are reviewed.",
+    "backUrl": "https://www.agilealliance.org/glossary/timebox/"
+  },
+  {
+    "frontTitle": "User Story",
+    "frontHint": "The primary unit of Agile work. Tap to see the definition.",
+    "backTitle": "User Story",
+    "backDefinition": "A short, informal description of a software feature written from the end-user's perspective, typically following the format: 'As a [user], I want [goal] so that [reason].'",
+    "backUrl": "https://www.agilealliance.org/glossary/user-stories/"
+  },
+  {
+    "frontTitle": "Velocity",
+    "frontHint": "A team throughput metric. Tap to see the definition.",
+    "backTitle": "Velocity",
+    "backDefinition": "A measure of the amount of work a Scrum team completes in a sprint, typically expressed in story points, used to forecast how much work the team can take on in future sprints.",
+    "backUrl": "https://www.agilealliance.org/glossary/velocity/"
+  },
+  {
+    "frontTitle": "Work In Progress (WIP)",
+    "frontHint": "Unfinished work in Agile. Tap to see the definition.",
+    "backTitle": "Work In Progress (WIP)",
+    "backDefinition": "Any work that has been started but not yet completed; in Kanban, WIP limits cap the number of active items per stage to reduce multitasking and improve flow.",
+    "backUrl": "https://www.agilealliance.org/glossary/kanban/"
+  }
+]
